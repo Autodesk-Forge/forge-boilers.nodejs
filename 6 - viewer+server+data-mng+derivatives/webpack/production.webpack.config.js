@@ -228,7 +228,7 @@ module.exports = {
       // also enable stage-0 features for async/await support
       {
         test: /\.jsx?$/,
-        exclude: /node_modules/,
+        exclude: /node_modules\/(?!(dompurify|jsoneditor)\/)/,
         use: [{
           loader: 'babel-loader',
           options: {
