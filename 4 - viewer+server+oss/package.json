@@ -29,7 +29,6 @@
     "forge-oauth2": "1.0.3",
     "forge-oss": "2.0.3",
     "helmet": "^2.1.1",
-    "html-minifier": "^2.1.3",
     "html-webpack-plugin": "^2.24.0",
     "imports-loader": "^0.6.5",
     "jquery": "^3.5.0",
